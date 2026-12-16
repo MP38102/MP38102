@@ -13,10 +13,25 @@ Ich entwickle native Apps für iOS und macOS, baue eigene Hardware- und IoT-Proj
 ---
 
 <!-- cool-readme:start -->
-<p align="left">
-  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/about.svg" width="400" alt="About" />
-  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/summary.svg" width="400" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/languages.svg" width="400" alt="Most used languages" />
-  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly.svg" width="400" alt="Weekly rhythm" />
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
 </p>
 <!-- cool-readme:end -->
