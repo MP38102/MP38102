@@ -3,12 +3,12 @@
 Ich entwickle native Apps für iOS und macOS, baue eigene Hardware- und IoT-Projekte und betreibe meine eigene Server-Infrastruktur.
 
 **Aktuelle Projekte**
-- **GrandOSC** — Native iOS- und macOS-App zur Steuerung von Lichtpulten über Open Sound Control (OSC)
-- **Home Lab & Self-Hosting** — Docker-Stack, Home Assistant, Nextcloud und eigene Game-Server-Netzwerke auf Linux- und Raspberry-Pi-Basis
-- **Hardware & Embedded** — Mikrocontroller-Setups (ESP32, Arduino), individuelle PCBs, Motion-Tracking und 3D-Druck
+- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS- und macOS-App zur Steuerung von Lichtpulten (grandMA3, ETC Eos, Infinity Chimp) über Open Sound Control (OSC)
+- **[Stundenplaner](https://github.com/MP38102/Stundenplaner)** — Stundenplan-App für das Wilhelm-Gymnasium in Swift
+- **[Watch-o-Boost](https://github.com/MP38102/Watch-o-Boost)** & **[GrandBoom](https://github.com/MP38102/GrandBoom)** — Weitere Swift- und Web-Projekte
 
 **Tech Stack**
-`Swift` `SwiftUI` `Python` `Java` `C++` `Linux` `Docker` `Git`
+`Swift` `SwiftUI` `Python` `HTML` `JavaScript` `Linux` `Docker` `Git`
 
 ---
 
