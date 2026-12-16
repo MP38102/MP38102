@@ -1,11 +1,11 @@
 ### Hi, ich bin Maxi
 
 Ich entwickle native Apps für iOS und macOS, baue eigene Hardware- und IoT-Projekte und betreibe meine eigene Server-Infrastruktur.
+Ich bin Vice coder mit claude-
 
 **Aktuelle Projekte**
-- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS- und macOS-App zur Steuerung von Lichtpulten (grandMA3, ETC Eos, Infinity Chimp) über Open Sound Control (OSC)
-- **[Stundenplaner](https://github.com/MP38102/Stundenplaner)** — Stundenplan-App für das Wilhelm-Gymnasium in Swift
-- **[Watch-o-Boost](https://github.com/MP38102/Watch-o-Boost)** & **[GrandBoom](https://github.com/MP38102/GrandBoom)** — Weitere Swift- und Web-Projekte
+- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS- und macOS-App zur Steuerung von Lichtpulten (grandMA3, Infinity Chimp) über Open Sound Control (OSC)
+- **[OmniChord](https://github.com/MP38102/Omnichord)** — Portables Musikinstrument fürs iPhone
 
 **Tech Stack**
 `Swift` `SwiftUI` `Python` `HTML` `JavaScript` `Linux` `Docker` `Git`
