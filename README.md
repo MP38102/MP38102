@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, ich bin Maxi
 
-<!--
-**MP38102/MP38102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle native Apps für iOS und macOS, baue eigene Hardware- und IoT-Projekte und betreibe meine eigene Server-Infrastruktur.
 
-Here are some ideas to get you started:
+**Aktuelle Projekte**
+- **GrandOSC** — Native iOS- und macOS-App zur Steuerung von Lichtpulten über Open Sound Control (OSC)
+- **Home Lab & Self-Hosting** — Docker-Stack, Home Assistant, Nextcloud und eigene Game-Server-Netzwerke auf Linux- und Raspberry-Pi-Basis
+- **Hardware & Embedded** — Mikrocontroller-Setups (ESP32, Arduino), individuelle PCBs, Motion-Tracking und 3D-Druck
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech Stack**
+`Swift` `SwiftUI` `Python` `Java` `C++` `Linux` `Docker` `Git`
+
+---
+
+<!-- cool-readme:start -->
+<p align="left">
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/about.svg" width="400" alt="About" />
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/summary.svg" width="400" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/languages.svg" width="400" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly.svg" width="400" alt="Weekly rhythm" />
+</p>
+<!-- cool-readme:end -->
