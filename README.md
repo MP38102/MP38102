@@ -1,11 +1,11 @@
-### Hi, ich bin Maxi
+### Hi, I'm Maxi
 
-Ich entwickle native Apps für iOS und macOS, baue eigene Hardware- und IoT-Projekte und betreibe meine eigene Server-Infrastruktur.
-Ich bin Vice coder mit claude-
+I'm a developer from Germany building native apps for iOS and macOS, creating custom hardware and IoT projects, and running my own server infrastructure.
+I'm a vibe coder working with Claude.
 
-**Aktuelle Projekte**
-- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS- und macOS-App zur Steuerung von Lichtpulten (grandMA3, Infinity Chimp) über Open Sound Control (OSC)
-- **[OmniChord](https://github.com/MP38102/Omnichord)** — Portables Musikinstrument fürs iPhone
+**Current Projects**
+- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS and macOS app for controlling lighting consoles (grandMA3, Infinity Chimp) via Open Sound Control (OSC)
+- **[OmniChord](https://github.com/MP38102/Omnichord)** — Portable musical instrument for iPhone
 
 **Tech Stack**
 `Swift` `SwiftUI` `Python` `HTML` `JavaScript` `Linux` `Docker` `Git`
