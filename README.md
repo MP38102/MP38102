@@ -10,6 +10,9 @@ I'm a vibe coder working with Claude.
 **Tech Stack**
 `Swift` `SwiftUI` `Python` `HTML` `JavaScript` `Linux` `Docker` `Git`
 
+
+<noscript><a href="https://liberapay.com/MP38102/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
+
 ---
 
 <!-- cool-readme:start -->
@@ -34,6 +37,4 @@ I'm a vibe coder working with Claude.
   <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
 </p>
-<script src="https://liberapay.com/MP38102/widgets/button.js"></script>
-<noscript><a href="https://liberapay.com/MP38102/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
 <!-- cool-readme:end -->
