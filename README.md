@@ -13,7 +13,7 @@ I'm a developer from Germany. I vibe code native apps for iPhone, iPad and Mac w
 ## Projects
 
 - [GrandOSC](https://github.com/MP38102/GrandOSC): Controls grandMA3, ETC Eos and Infinity Chimp lighting consoles from an iPad, iPhone or Mac. You can put three iPads together as one desk.
-- [Knot](https://www.producthunt.com/products/knot-4): A habit tracker for two people who share one streak. If one of you misses a day, you both lose it.
+- [Knot](https://knot-app.de): A habit tracker for two people who share one streak. If one of you misses a day, you both lose it. It's also on [Product Hunt](https://www.producthunt.com/products/knot-4).
 - [Klappkordeon](https://github.com/MP38102/klappkordeon): Turns a MacBook into an accordion. The screen lid is the bellows, so you have to keep moving it to get any sound.
 - [OmniChord](https://github.com/MP38102/OmniChord): A chord synth for iPhone. You play chords on seven pads and change them with a joystick. There's a looper too.
 - [Yeti Rush](https://github.com/MP38102/Ski-Game): An endless ski game for iPad. You do tricks off the jumps while a yeti chases you.
