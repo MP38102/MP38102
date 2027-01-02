@@ -12,6 +12,7 @@ I'm a vibe coder working with Claude.
 
 
 <noscript><a href="https://liberapay.com/MP38102/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
+<a href="https://www.producthunt.com/products/knot-4?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5" target="_blank" rel="noopener noreferrer"><img alt="Knot - Habit tracker for two: keep a shared streak | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1392427&amp;theme=dark&amp;t=1798882780023"></a>
 
 ---
 
