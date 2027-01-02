@@ -7,3 +7,4 @@ look:
   style: dotmatrix
   color: github
   background: none
+show: [summary, languages, weekly]

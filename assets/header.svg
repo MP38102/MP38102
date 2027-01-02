@@ -1,56 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="t">
-<title id="t">MAXI, spelled out in stage lamps under four moving lights</title>
-<style>
-.b{transform:rotate(var(--a));animation:sweep 10s ease-in-out infinite alternate}
-.l{animation:cue 14s linear infinite}
-@keyframes sweep{from{transform:rotate(var(--a))}to{transform:rotate(var(--b))}}
-@keyframes cue{0%,88%{opacity:1}90%,95%{opacity:.06}96%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.b,.l{animation:none}}
-</style>
-<defs>
-<clipPath id="c"><rect width="960" height="360" rx="18"/></clipPath>
-<pattern id="off" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="8" fill="#12141c"/><circle cx="12" cy="12" r="3" fill="#1c1f2b"/></pattern>
-<radialGradient id="glow"><stop offset=".25" stop-color="#ffb347" stop-opacity=".6"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
-<radialGradient id="bulb"><stop offset="0" stop-color="#fffdf5"/><stop offset=".5" stop-color="#ffe2a3"/><stop offset="1" stop-color="#ffab3d"/></radialGradient>
-<g id="on"><circle r="21" fill="url(#glow)"/><circle r="8.5" fill="url(#bulb)"/></g>
-<linearGradient id="a" x1="0" y1="48" x2="0" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#ff3d81" stop-opacity=".75"/><stop offset="1" stop-color="#ff3d81" stop-opacity="0"/></linearGradient>
-<linearGradient id="b" x1="0" y1="48" x2="0" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#2f7bff" stop-opacity=".8"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/></linearGradient>
-</defs>
-<g clip-path="url(#c)">
-<rect width="960" height="360" fill="#08090d"/>
-<rect y="72" width="960" height="288" fill="url(#off)"/>
-<path class="b" style="--a:-34deg;--b:8deg;animation-duration:9s;transform-origin:132px 40px" d="M125 48L57 440H207L139 48Z" fill="url(#a)"/>
-<path class="b" style="--a:-20deg;--b:24deg;animation-duration:11s;transform-origin:364px 40px" d="M357 48L289 440H439L371 48Z" fill="url(#b)"/>
-<path class="b" style="--a:20deg;--b:-24deg;animation-duration:11s;transform-origin:596px 40px" d="M589 48L521 440H671L603 48Z" fill="url(#b)"/>
-<path class="b" style="--a:34deg;--b:-8deg;animation-duration:9s;transform-origin:828px 40px" d="M821 48L753 440H903L835 48Z" fill="url(#a)"/>
-<g class="l" style="animation-delay:0.00s"><use href="#on" x="84" y="132"/><use href="#on" x="84" y="156"/><use href="#on" x="84" y="180"/><use href="#on" x="84" y="204"/><use href="#on" x="84" y="228"/><use href="#on" x="84" y="252"/><use href="#on" x="84" y="276"/></g>
-<g class="l" style="animation-delay:0.04s"><use href="#on" x="108" y="156"/><use href="#on" x="108" y="180"/></g>
-<g class="l" style="animation-delay:0.09s"><use href="#on" x="132" y="180"/><use href="#on" x="132" y="204"/></g>
-<g class="l" style="animation-delay:0.14s"><use href="#on" x="156" y="204"/><use href="#on" x="156" y="228"/></g>
-<g class="l" style="animation-delay:0.18s"><use href="#on" x="180" y="180"/><use href="#on" x="180" y="204"/></g>
-<g class="l" style="animation-delay:0.22s"><use href="#on" x="204" y="156"/><use href="#on" x="204" y="180"/></g>
-<g class="l" style="animation-delay:0.27s"><use href="#on" x="228" y="132"/><use href="#on" x="228" y="156"/><use href="#on" x="228" y="180"/><use href="#on" x="228" y="204"/><use href="#on" x="228" y="228"/><use href="#on" x="228" y="252"/><use href="#on" x="228" y="276"/></g>
-<g class="l" style="animation-delay:0.32s"><use href="#on" x="324" y="180"/><use href="#on" x="324" y="204"/><use href="#on" x="324" y="228"/><use href="#on" x="324" y="252"/><use href="#on" x="324" y="276"/></g>
-<g class="l" style="animation-delay:0.36s"><use href="#on" x="348" y="156"/><use href="#on" x="348" y="180"/><use href="#on" x="348" y="204"/><use href="#on" x="348" y="228"/><use href="#on" x="348" y="252"/><use href="#on" x="348" y="276"/></g>
-<g class="l" style="animation-delay:0.40s"><use href="#on" x="372" y="132"/><use href="#on" x="372" y="156"/><use href="#on" x="372" y="228"/></g>
-<g class="l" style="animation-delay:0.45s"><use href="#on" x="396" y="132"/><use href="#on" x="396" y="156"/><use href="#on" x="396" y="228"/></g>
-<g class="l" style="animation-delay:0.49s"><use href="#on" x="420" y="156"/><use href="#on" x="420" y="180"/><use href="#on" x="420" y="204"/><use href="#on" x="420" y="228"/><use href="#on" x="420" y="252"/><use href="#on" x="420" y="276"/></g>
-<g class="l" style="animation-delay:0.54s"><use href="#on" x="444" y="180"/><use href="#on" x="444" y="204"/><use href="#on" x="444" y="228"/><use href="#on" x="444" y="252"/><use href="#on" x="444" y="276"/></g>
-<g class="l" style="animation-delay:0.58s"><use href="#on" x="540" y="132"/><use href="#on" x="540" y="276"/></g>
-<g class="l" style="animation-delay:0.63s"><use href="#on" x="564" y="132"/><use href="#on" x="564" y="156"/><use href="#on" x="564" y="252"/><use href="#on" x="564" y="276"/></g>
-<g class="l" style="animation-delay:0.67s"><use href="#on" x="588" y="156"/><use href="#on" x="588" y="180"/><use href="#on" x="588" y="228"/><use href="#on" x="588" y="252"/></g>
-<g class="l" style="animation-delay:0.72s"><use href="#on" x="612" y="180"/><use href="#on" x="612" y="204"/><use href="#on" x="612" y="228"/></g>
-<g class="l" style="animation-delay:0.77s"><use href="#on" x="636" y="156"/><use href="#on" x="636" y="180"/><use href="#on" x="636" y="228"/><use href="#on" x="636" y="252"/></g>
-<g class="l" style="animation-delay:0.81s"><use href="#on" x="660" y="132"/><use href="#on" x="660" y="156"/><use href="#on" x="660" y="252"/><use href="#on" x="660" y="276"/></g>
-<g class="l" style="animation-delay:0.85s"><use href="#on" x="684" y="132"/><use href="#on" x="684" y="276"/></g>
-<g class="l" style="animation-delay:0.90s"><use href="#on" x="780" y="132"/><use href="#on" x="780" y="276"/></g>
-<g class="l" style="animation-delay:0.94s"><use href="#on" x="804" y="132"/><use href="#on" x="804" y="156"/><use href="#on" x="804" y="180"/><use href="#on" x="804" y="204"/><use href="#on" x="804" y="228"/><use href="#on" x="804" y="252"/><use href="#on" x="804" y="276"/></g>
-<g class="l" style="animation-delay:0.99s"><use href="#on" x="828" y="132"/><use href="#on" x="828" y="156"/><use href="#on" x="828" y="180"/><use href="#on" x="828" y="204"/><use href="#on" x="828" y="228"/><use href="#on" x="828" y="252"/><use href="#on" x="828" y="276"/></g>
-<g class="l" style="animation-delay:1.03s"><use href="#on" x="852" y="132"/><use href="#on" x="852" y="276"/></g>
-<path d="M0 20l20-14l20 14M40 20l20-14l20 14M80 20l20-14l20 14M120 20l20-14l20 14M160 20l20-14l20 14M200 20l20-14l20 14M240 20l20-14l20 14M280 20l20-14l20 14M320 20l20-14l20 14M360 20l20-14l20 14M400 20l20-14l20 14M440 20l20-14l20 14M480 20l20-14l20 14M520 20l20-14l20 14M560 20l20-14l20 14M600 20l20-14l20 14M640 20l20-14l20 14M680 20l20-14l20 14M720 20l20-14l20 14M760 20l20-14l20 14M800 20l20-14l20 14M840 20l20-14l20 14M880 20l20-14l20 14M920 20l20-14l20 14M0 6H960M0 20H960" fill="none" stroke="#4a5060" stroke-width="2.5"/>
-<g><path d="M116 20h32v9h-32z" fill="#2b2f3a"/><g class="b" style="--a:-34deg;--b:8deg;animation-duration:9s;transform-origin:132px 40px"><rect x="121" y="26" width="22" height="27" rx="6" fill="#3a3f4d"/><ellipse cx="132" cy="52" rx="8" ry="3" fill="#fff"/></g></g>
-<g><path d="M348 20h32v9h-32z" fill="#2b2f3a"/><g class="b" style="--a:-20deg;--b:24deg;animation-duration:11s;transform-origin:364px 40px"><rect x="353" y="26" width="22" height="27" rx="6" fill="#3a3f4d"/><ellipse cx="364" cy="52" rx="8" ry="3" fill="#fff"/></g></g>
-<g><path d="M580 20h32v9h-32z" fill="#2b2f3a"/><g class="b" style="--a:20deg;--b:-24deg;animation-duration:11s;transform-origin:596px 40px"><rect x="585" y="26" width="22" height="27" rx="6" fill="#3a3f4d"/><ellipse cx="596" cy="52" rx="8" ry="3" fill="#fff"/></g></g>
-<g><path d="M812 20h32v9h-32z" fill="#2b2f3a"/><g class="b" style="--a:34deg;--b:-8deg;animation-duration:9s;transform-origin:828px 40px"><rect x="817" y="26" width="22" height="27" rx="6" fill="#3a3f4d"/><ellipse cx="828" cy="52" rx="8" ry="3" fill="#fff"/></g></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="220" viewBox="0 0 940 220" role="img" aria-labelledby="t">
+<title id="t">MAXI, spelled out in stage lamps</title>
+<pattern id="off" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="6.5" fill="#21242b"/></pattern>
+<rect width="940" height="220" rx="14" fill="#15171c"/>
+<rect width="940" height="220" rx="14" fill="url(#off)"/>
+<path d="M150 50h0M270 50h0M150 70h0M170 70h0M250 70h0M270 70h0M150 90h0M170 90h0M190 90h0M230 90h0M250 90h0M270 90h0M150 110h0M190 110h0M210 110h0M230 110h0M270 110h0M150 130h0M210 130h0M270 130h0M150 150h0M270 150h0M150 170h0M270 170h0M390 50h0M410 50h0M370 70h0M390 70h0M410 70h0M430 70h0M350 90h0M370 90h0M430 90h0M450 90h0M350 110h0M370 110h0M430 110h0M450 110h0M350 130h0M370 130h0M390 130h0M410 130h0M430 130h0M450 130h0M350 150h0M370 150h0M430 150h0M450 150h0M350 170h0M370 170h0M430 170h0M450 170h0M530 50h0M550 50h0M630 50h0M650 50h0M550 70h0M570 70h0M610 70h0M630 70h0M570 90h0M590 90h0M610 90h0M590 110h0M570 130h0M590 130h0M610 130h0M550 150h0M570 150h0M610 150h0M630 150h0M530 170h0M550 170h0M630 170h0M650 170h0M730 50h0M750 50h0M770 50h0M790 50h0M750 70h0M770 70h0M750 90h0M770 90h0M750 110h0M770 110h0M750 130h0M770 130h0M750 150h0M770 150h0M730 170h0M750 170h0M770 170h0M790 170h0" stroke="#ffe2a3" stroke-width="14" stroke-linecap="round"/>
 </svg>

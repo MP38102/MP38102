@@ -1,30 +1,27 @@
-<img src="assets/header.svg" width="100%" alt="MAXI, spelled out in stage lamps under four moving lights">
+<img src="assets/header.svg" width="100%" alt="MAXI, spelled out in stage lamps">
 
-### I run stage lights from an iPad and play my MacBook like an accordion.
+# Hi, I'm Maxi
 
-Hi, I'm Maxi, a developer from Germany. I build native apps for iPhone, iPad and Mac, make my own hardware and IoT projects, and run my own servers. I vibe code all of it with Claude.
+I'm a developer from Germany. I vibe code native apps for iPhone, iPad and Mac with Claude. I also build my own hardware and IoT stuff, and I run my own servers.
 
 <p>
-<a href="https://www.producthunt.com/products/knot-4?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5"><img src="assets/producthunt.svg" height="60" alt="See Knot on Product Hunt"></a>
+<a href="https://www.producthunt.com/products/knot-4?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5"><img src="assets/producthunt.svg" height="52" alt="See Knot on Product Hunt"></a>
 &nbsp;
-<a href="https://liberapay.com/MP38102/donate"><img src="assets/donate.svg" height="60" alt="Donate on Liberapay"></a>
+<a href="https://liberapay.com/MP38102/donate"><img src="assets/donate.svg" height="52" alt="Donate on Liberapay"></a>
 </p>
 
-## Cue list
+## Projects
 
-| Cue | Project | What happens on GO |
-|:---:|:---|:---|
-| **1** | **[GrandOSC](https://github.com/MP38102/GrandOSC)** | Your iPad, iPhone or Mac becomes a remote for grandMA3, ETC Eos and Infinity Chimp. Three iPads work together as one desk. |
-| **2** | **[Knot](https://www.producthunt.com/products/knot-4?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5)** | A habit tracker for two with one shared streak. If one of you misses a day, it breaks for both. |
-| **3** | **[Klappkordeon](https://github.com/MP38102/klappkordeon)** | An accordion for the MacBook. The screen lid is the bellows: no movement, no sound. |
-| **4** | **[OmniChord](https://github.com/MP38102/OmniChord)** | A chord synth for iPhone. Seven pads play the chords, a joystick bends them, and a looper stacks them up. |
-| **5** | **[Yeti Rush](https://github.com/MP38102/Ski-Game)** | An endless ski run for iPad with jumps, tricks and a yeti right behind you. |
+- [GrandOSC](https://github.com/MP38102/GrandOSC): Controls grandMA3, ETC Eos and Infinity Chimp lighting consoles from an iPad, iPhone or Mac. You can put three iPads together as one desk.
+- [Knot](https://www.producthunt.com/products/knot-4): A habit tracker for two people who share one streak. If one of you misses a day, you both lose it.
+- [OmniChord](https://github.com/MP38102/OmniChord): A chord synth for iPhone. You play chords on seven pads and change them with a joystick. There's a looper too.
+- [Yeti Rush](https://github.com/MP38102/Ski-Game): An endless ski game for iPad. You do tricks off the jumps while a yeti chases you.
 
-## Patched in
+## Tech stack
 
 `Swift` `SwiftUI` `Python` `JavaScript` `HTML` `Linux` `Docker` `Git`
 
-## Meters
+## GitHub stats
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->

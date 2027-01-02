@@ -1,15 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68" role="img" aria-labelledby="t">
-<title id="t">Knot on Product Hunt</title>
-<style>
-.s{animation:s 7s ease-in-out infinite}
-@keyframes s{0%,70%{transform:translateX(-120px)}100%{transform:translateX(400px)}}
-@media (prefers-reduced-motion:reduce){.s{animation:none}}
-text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#14100c}
-</style>
-<clipPath id="c"><rect width="280" height="68" rx="14"/></clipPath>
-<g clip-path="url(#c)"><rect width="280" height="68" fill="#ff6154"/>
-<path class="s" transform="translate(-120)" d="M30 0h50L50 68H0z" fill="#fff" opacity=".3"/></g>
-<circle cx="38" cy="34" r="20" fill="#14100c"/><path fill="#ff6154" fill-rule="evenodd" d="M31 24h9.5a7 7 0 0 1 0 14H36v6h-5zM36 28.7v4.6h4.3a2.3 2.3 0 0 0 0-4.6z"/>
-<text x="72" y="27" font-size="13" font-weight="500">See Knot on</text>
-<text x="72" y="49" font-size="21" font-weight="700">Product Hunt</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52" role="img" aria-labelledby="t">
+<title id="t">See Knot on Product Hunt</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f0f2f5}</style>
+<rect x=".5" y=".5" width="199" height="51" rx="10" fill="#21242b" stroke="#454a55"/>
+<circle cx="28" cy="26" r="14" fill="#ff6154"/>
+<path transform="translate(1.3 2.9) scale(.68)" fill="#21242b" fill-rule="evenodd" d="M31 24h9.5a7 7 0 0 1 0 14H36v6h-5zM36 28.7v4.6h4.3a2.3 2.3 0 0 0 0-4.6z"/>
+<text x="54" y="21" font-size="12">See Knot on</text>
+<text x="54" y="39" font-size="16" font-weight="600">Product Hunt</text>
 </svg>
