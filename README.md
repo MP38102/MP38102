@@ -1,20 +1,30 @@
-### Hi, I'm Maxi
+<img src="assets/header.svg" width="100%" alt="MAXI, spelled out in stage lamps under four moving lights">
 
-I'm a developer from Germany building native apps for iOS and macOS, creating custom hardware and IoT projects, and running my own server infrastructure.
-I'm a vibe coder working with Claude.
+### I run stage lights from an iPad and play my MacBook like an accordion.
 
-**Current Projects**
-- **[GrandOSC](https://github.com/MP38102/GrandOSC)** — Native iOS and macOS app for controlling lighting consoles (grandMA3, Infinity Chimp) via Open Sound Control (OSC)
-- **[OmniChord](https://github.com/MP38102/Omnichord)** — Portable musical instrument for iPhone
+Hi, I'm Maxi, a developer from Germany. I build native apps for iPhone, iPad and Mac, make my own hardware and IoT projects, and run my own servers. I vibe code all of it with Claude.
 
-**Tech Stack**
-`Swift` `SwiftUI` `Python` `HTML` `JavaScript` `Linux` `Docker` `Git`
+<p>
+<a href="https://www.producthunt.com/products/knot-4?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5"><img src="assets/producthunt.svg" height="60" alt="See Knot on Product Hunt"></a>
+&nbsp;
+<a href="https://liberapay.com/MP38102/donate"><img src="assets/donate.svg" height="60" alt="Donate on Liberapay"></a>
+</p>
 
+## Cue list
 
-<noscript><a href="https://liberapay.com/MP38102/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
-<a href="https://www.producthunt.com/products/knot-4?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5" target="_blank" rel="noopener noreferrer"><img alt="Knot - Habit tracker for two: keep a shared streak | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1392427&amp;theme=dark&amp;t=1798882780023"></a>
+| Cue | Project | What happens on GO |
+|:---:|:---|:---|
+| **1** | **[GrandOSC](https://github.com/MP38102/GrandOSC)** | Your iPad, iPhone or Mac becomes a remote for grandMA3, ETC Eos and Infinity Chimp. Three iPads work together as one desk. |
+| **2** | **[Knot](https://www.producthunt.com/products/knot-4?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-knot-5)** | A habit tracker for two with one shared streak. If one of you misses a day, it breaks for both. |
+| **3** | **[Klappkordeon](https://github.com/MP38102/klappkordeon)** | An accordion for the MacBook. The screen lid is the bellows: no movement, no sound. |
+| **4** | **[OmniChord](https://github.com/MP38102/OmniChord)** | A chord synth for iPhone. Seven pads play the chords, a joystick bends them, and a looper stacks them up. |
+| **5** | **[Yeti Rush](https://github.com/MP38102/Ski-Game)** | An endless ski run for iPad with jumps, tricks and a yeti right behind you. |
 
----
+## Patched in
+
+`Swift` `SwiftUI` `Python` `JavaScript` `HTML` `Linux` `Docker` `Git`
+
+## Meters
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
@@ -29,10 +39,6 @@ I'm a vibe coder working with Claude.
 </picture>
 </p>
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/contributions-light.svg" width="400" alt="Notable contributions">
-</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly-dark.svg">
   <img src="https://raw.githubusercontent.com/MP38102/MP38102/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
